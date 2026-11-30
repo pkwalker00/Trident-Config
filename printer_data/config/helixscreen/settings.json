@@ -52,16 +52,6 @@
       },
       {
         "phases": {
-          "2": 13,
-          "7": 48
-        },
-        "temp_bucket": 2,
-        "timestamp": 1791582996,
-        "total": 238,
-        "window": 1
-      },
-      {
-        "phases": {
           "2": 13
         },
         "temp_bucket": 2,
@@ -146,6 +136,16 @@
         "temp_bucket": 2,
         "timestamp": 1794093836,
         "total": 276,
+        "window": 1
+      },
+      {
+        "phases": {
+          "2": 14,
+          "7": 187
+        },
+        "temp_bucket": 2,
+        "timestamp": 1794101030,
+        "total": 329,
         "window": 1
       }
     ]
@@ -305,7 +305,7 @@
             "tmc2240 stepper_y",
             "tmc2240 stepper_y1"
           ],
-          "timestamp": "2026-11-07T22:07:34Z"
+          "timestamp": "2026-11-30T16:34:39Z"
         },
         "optional": []
       },
@@ -707,7 +707,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.7101824879646301
+        "heat_rate": 1.0835545063018799
       },
       "heater_bed": {
         "heat_rate": 6.627641677856445
